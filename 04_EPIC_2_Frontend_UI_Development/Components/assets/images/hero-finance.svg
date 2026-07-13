@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="16" fill="#0d1f3c"/>
+  <rect x="40" y="180" width="50" height="80" rx="6" fill="#1565c0" opacity="0.8"/>
+  <rect x="110" y="140" width="50" height="120" rx="6" fill="#42a5f5" opacity="0.8"/>
+  <rect x="180" y="100" width="50" height="160" rx="6" fill="#00bcd4" opacity="0.9"/>
+  <rect x="250" y="120" width="50" height="140" rx="6" fill="#1565c0" opacity="0.7"/>
+  <rect x="320" y="60" width="50" height="200" rx="6" fill="#00bcd4" opacity="0.8"/>
+  <path d="M60 80 L120 100 L200 50 L280 90 L340 40" stroke="#00bcd4" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="200" cy="50" r="8" fill="#00bcd4"/>
+  <text x="200" y="270" text-anchor="middle" fill="#90a4ae" font-family="Inter,sans-serif" font-size="14">Financial Analytics</text>
+</svg>

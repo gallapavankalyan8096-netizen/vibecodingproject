@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — FinWise AI</title>
+  <link rel="icon" href="/assets/icons/logo.svg" type="image/svg+xml">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="/css/style.css" rel="stylesheet">
+  <link href="/css/glassmorphism.css" rel="stylesheet">
+  <link href="/css-responsive/responsive.css" rel="stylesheet">
+  <link href="/css-responsive/animations.css" rel="stylesheet">
+  <link href="/css-dashboard/dashboard.css" rel="stylesheet">
+  <link href="/css-features/Loan%20Eligibility%20Checker/loan-eligibility.css" rel="stylesheet">
+  <link href="/css-features/Credit%20Score%20Analyzer/credit-analyzer.css" rel="stylesheet">
+  <link href="/css-features/EMI%20Calculator/emi-calculator.css" rel="stylesheet">
+</head>
+<body>
+  <div id="app-boot-loader" class="page-loader"><div class="loader-content"><img src="/assets/icons/logo.svg" alt="" width="56" class="loader-logo"><p>Loading dashboard…</p></div></div>
+  <div data-navbar></div>
+
+  <main class="main-content dashboard-page">
+    <header class="dash-header glass-card">
+      <div class="dash-user-info">
+        <div class="dash-avatar" id="dash-avatar">?</div>
+        <div>
+          <h1 id="dash-greeting">Welcome back</h1>
+          <p id="dash-email" class="text-muted"></p>
+        </div>
+      </div>
+      <div class="integration-badges">
+        <span class="badge">API: <strong id="api-status">—</strong></span>
+        <span class="badge">Claude: <strong id="claude-status">—</strong></span>
+        <span class="badge">Sheets: <strong id="sheets-status">—</strong></span>
+      </div>
+    </header>
+
+    <section class="stats-grid">
+      <div class="stat-card glass-card"><span class="stat-label">Eligibility</span><span class="stat-value" id="stat-eligibility">—</span></div>
+      <div class="stat-card glass-card"><span class="stat-label">Credit Score</span><span class="stat-value" id="stat-credit">—</span></div>
+      <div class="stat-card glass-card"><span class="stat-label">Last EMI</span><span class="stat-value" id="stat-emi">—</span></div>
+      <div class="stat-card glass-card"><span class="stat-label">Income</span><span class="stat-value" id="stat-income">—</span></div>
+    </section>
+
+    <div class="dashboard-grid">
+      <!-- Loan Eligibility -->
+      <section class="dash-panel glass-card" id="loan-panel">
+        <h2><i class="fas fa-hand-holding-dollar"></i> Loan Eligibility</h2>
+        <form id="loan-eligibility-form" class="dash-form" novalidate>
+          <div class="form-row">
+            <label>Age<input type="number" name="age" value="32" min="18" max="70" required></label>
+            <label>Monthly Income (₹)<input type="number" name="income" value="50000" min="0" required></label>
+          </div>
+          <div class="form-row">
+            <label>Credit Score<input type="number" name="credit_score" value="720" min="300" max="900" required></label>
+            <label>Loan Amount (₹)<input type="number" name="loan_amount" value="2000000" min="0" required></label>
+          </div>
+          <div class="form-row">
+            <label>Tenure (months)<input type="number" name="tenure_months" value="120" min="1" required></label>
+            <label>Interest Rate (%)<input type="number" name="interest_rate" value="9.5" step="0.1" min="0"></label>
+          </div>
+          <label>Existing EMI (₹)<input type="number" name="existing_emi" value="0" min="0"></label>
+          <button type="submit" class="btn btn-primary"><i class="fas fa-check-circle"></i> Check Eligibility</button>
+        </form>
+        <div id="eligibility-result" hidden></div>
+      </section>
+
+      <!-- Credit Score -->
+      <section class="dash-panel glass-card" id="credit-panel">
+        <h2><i class="fas fa-gauge-high"></i> Credit Score Analyzer</h2>
+        <form id="credit-analysis-form" class="dash-form" novalidate>
+          <label>Credit Score (300–900)<input type="number" name="credit_score" value="745" min="300" max="900" required></label>
+          <button type="submit" class="btn btn-primary"><i class="fas fa-chart-line"></i> Analyze Score</button>
+        </form>
+        <div class="credit-result">
+          <div class="credit-meter"><div class="credit-meter-fill" id="credit-meter-fill"></div></div>
+          <p>Score: <strong id="credit-score-display">—</strong> · Rating: <strong id="credit-rating-display">—</strong></p>
+          <ul id="credit-suggestions" class="suggestions-list"></ul>
+        </div>
+      </section>
+
+      <!-- EMI Calculator -->
+      <section class="dash-panel glass-card" id="emi-panel">
+        <h2><i class="fas fa-calculator"></i> EMI Calculator</h2>
+        <form id="emi-calculator-form" class="dash-form" novalidate>
+          <label>Principal (₹)<input type="number" name="principal" value="1500000" min="0" required></label>
+          <div class="form-row">
+            <label>Interest Rate (%)<input type="number" name="interest_rate" value="9.5" step="0.1" required></label>
+            <label>Tenure (months)<input type="number" name="tenure_months" value="120" min="1" required></label>
+          </div>
+          <button type="submit" class="btn btn-primary"><i class="fas fa-calculator"></i> Calculate EMI</button>
+        </form>
+        <div class="emi-summary">
+          <div><span>Monthly EMI</span><strong id="emi-value">—</strong></div>
+          <div><span>Total Payment</span><strong id="emi-total">—</strong></div>
+          <div><span>Total Interest</span><strong id="emi-interest">—</strong></div>
+        </div>
+        <div id="emi-schedule" class="schedule-table"></div>
+      </section>
+
+      <!-- AI Advisor -->
+      <section class="dash-panel glass-card" id="ai-panel">
+        <h2><i class="fas fa-robot"></i> AI Financial Advisor</h2>
+        <div class="form-row">
+          <label>Monthly Expenses (₹)<input type="number" name="expenses" value="30000" min="0"></label>
+          <label>Financial Goal<input type="text" name="goal" value="general savings" placeholder="e.g. home loan, retirement"></label>
+        </div>
+        <button type="button" id="refresh-ai-tips" class="btn btn-outline"><i class="fas fa-rotate"></i> Refresh Tips</button>
+        <div id="ai-recommendations" class="ai-tips-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><p>FinWise AI &copy; 2026</p></footer>
+
+  <script src="/components/loader.js"></script>
+  <script src="/components/toast.js"></script>
+  <script src="/components/navbar.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js-epic3/Financial%20Logic/validation-rules.js"></script>
+  <script src="/js-epic3/Financial%20Logic/financial-engine.js"></script>
+  <script src="/forms/validation.js"></script>
+  <script src="/js-ai/prompt-templates.js"></script>
+  <script src="/js-ai/ai-service.js"></script>
+  <script src="/js-sheets/sheets-service.js"></script>
+  <script src="/dashboard-ui/dashboard.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

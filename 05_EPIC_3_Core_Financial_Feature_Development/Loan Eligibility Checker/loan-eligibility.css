@@ -1,0 +1,294 @@
+/**
+ * FinWise AI — Loan Eligibility Checker Styles
+ * Result cards, risk badges, and form layout.
+ */
+
+/* ── Container ─────────────────────────────────────────────────────────────── */
+
+.le-checker {
+  max-width: 720px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #1a1a2e;
+}
+
+.le-header {
+  margin-bottom: 1.5rem;
+}
+
+.le-title {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f3460;
+}
+
+.le-subtitle {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+/* ── Form ──────────────────────────────────────────────────────────────────── */
+
+.le-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.le-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.le-field--full {
+  grid-column: 1 / -1;
+}
+
+.le-label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.le-field input {
+  padding: 0.625rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.le-field input:focus {
+  outline: none;
+  border-color: #0f3460;
+  box-shadow: 0 0 0 3px rgba(15, 52, 96, 0.15);
+}
+
+.le-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.le-btn {
+  padding: 0.625rem 1.25rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.le-btn:active {
+  transform: scale(0.98);
+}
+
+.le-btn--primary {
+  background: #0f3460;
+  color: #fff;
+}
+
+.le-btn--primary:hover {
+  background: #16213e;
+}
+
+.le-btn--secondary {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.le-btn--secondary:hover {
+  background: #d1d5db;
+}
+
+/* ── Result Cards ──────────────────────────────────────────────────────────── */
+
+.le-results {
+  margin-top: 1.5rem;
+}
+
+.le-card {
+  border-radius: 12px;
+  padding: 1.25rem;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.le-card--approved {
+  border-left: 4px solid #10b981;
+  background: linear-gradient(135deg, #f0fdf4 0%, #fff 40%);
+}
+
+.le-card--rejected {
+  border-left: 4px solid #ef4444;
+  background: linear-gradient(135deg, #fef2f2 0%, #fff 40%);
+}
+
+.le-card--error {
+  border-left: 4px solid #f59e0b;
+  background: #fffbeb;
+}
+
+.le-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.le-card__status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.le-status-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.le-card--approved .le-status-icon {
+  background: #10b981;
+  color: #fff;
+}
+
+.le-card--rejected .le-status-icon {
+  background: #ef4444;
+  color: #fff;
+}
+
+.le-card__title {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+/* ── Risk Badges ───────────────────────────────────────────────────────────── */
+
+.le-risk-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.le-risk-badge--low {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.le-risk-badge--medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.le-risk-badge--high {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* ── Metrics Grid ──────────────────────────────────────────────────────────── */
+
+.le-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.le-metric {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.le-metric__label {
+  display: block;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6b7280;
+  margin-bottom: 0.25rem;
+}
+
+.le-metric__value {
+  display: block;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f3460;
+}
+
+/* ── Eligibility Score Bar ─────────────────────────────────────────────────── */
+
+.le-score-bar {
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.le-score-bar__fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0f3460, #10b981);
+  border-radius: 4px;
+  transition: width 0.6s ease;
+}
+
+/* ── Reasons List ────────────────────────────────────────────────────────────── */
+
+.le-reasons-section {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 0.75rem;
+}
+
+.le-reasons__heading {
+  margin: 0 0 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.le-reasons {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 0.875rem;
+  color: #374151;
+}
+
+.le-reasons li {
+  margin-bottom: 0.25rem;
+}
+
+/* ── Responsive ────────────────────────────────────────────────────────────── */
+
+@media (max-width: 600px) {
+  .le-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .le-metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

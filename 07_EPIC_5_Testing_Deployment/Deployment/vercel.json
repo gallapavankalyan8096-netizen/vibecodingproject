@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "06_EPIC_4_Client_Logic_Integration/API Services/app.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "06_EPIC_4_Client_Logic_Integration/API Services/app.py"
+    }
+  ]
+}

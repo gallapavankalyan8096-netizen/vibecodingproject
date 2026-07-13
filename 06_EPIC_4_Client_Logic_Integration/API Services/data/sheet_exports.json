@@ -1,0 +1,47 @@
+[
+  {
+    "timestamp": "2026-07-12T05:05:42.617958+00:00",
+    "type": "loan_eligibility",
+    "name": "pavan",
+    "income": "50000",
+    "amount": "2000000",
+    "score": "720",
+    "result": "{\"credit_rating\": \"Good\", \"eligibility_score\": 75, \"eligible\": false, \"emi\": 25879.51, \"emi_ratio\": 51.76, \"input\": {\"age\": \"32\", \"income\": \"50000\", \"credit_score\": \"720\", \"loan_amount\": \"2000000\", \"tenure_months\": \"120\", \"interest_rate\": \"9.5\", \"existing_emi\": \"1\"}, \"monthly_emi\": 25879.51, \"reasons\": [\"EMI-to-income ratio 51.8% exceeds 50% limit\"], \"recommendation\": \"Not Approved\", \"risk_level\": \"high\", \"timestamp\": \"2026-07-12T05:05:42.528940+00:00\", \"total_interest\": 1105541.38, \"total_payment\": 3105541.38}"
+  },
+  {
+    "timestamp": "2026-07-12T05:05:44.535276+00:00",
+    "type": "loan_eligibility",
+    "name": "pavan",
+    "income": "50000",
+    "amount": "2000000",
+    "score": "720",
+    "result": "{\"credit_rating\": \"Good\", \"eligibility_score\": 75, \"eligible\": false, \"emi\": 25879.51, \"emi_ratio\": 51.76, \"input\": {\"age\": \"32\", \"income\": \"50000\", \"credit_score\": \"720\", \"loan_amount\": \"2000000\", \"tenure_months\": \"120\", \"interest_rate\": \"9.5\", \"existing_emi\": \"1\"}, \"monthly_emi\": 25879.51, \"reasons\": [\"EMI-to-income ratio 51.8% exceeds 50% limit\"], \"recommendation\": \"Not Approved\", \"risk_level\": \"high\", \"timestamp\": \"2026-07-12T05:05:44.503267+00:00\", \"total_interest\": 1105541.38, \"total_payment\": 3105541.38}"
+  },
+  {
+    "timestamp": "2026-07-12T05:43:10.776972+00:00",
+    "type": "loan_eligibility",
+    "name": "pavan",
+    "income": "50000",
+    "amount": "2000000",
+    "score": "720",
+    "result": "{\"credit_rating\": \"Good\", \"eligibility_score\": 75, \"eligible\": false, \"emi\": 25879.51, \"emi_ratio\": 51.76, \"input\": {\"age\": \"32\", \"income\": \"50000\", \"credit_score\": \"720\", \"loan_amount\": \"2000000\", \"tenure_months\": \"120\", \"interest_rate\": \"9.5\", \"existing_emi\": \"0\"}, \"monthly_emi\": 25879.51, \"reasons\": [\"EMI-to-income ratio 51.8% exceeds 50% limit\"], \"recommendation\": \"Not Approved\", \"risk_level\": \"high\", \"timestamp\": \"2026-07-12T05:43:10.651474+00:00\", \"total_interest\": 1105541.38, \"total_payment\": 3105541.38}"
+  },
+  {
+    "timestamp": "2026-07-12T12:00:13.244041+00:00",
+    "type": "loan_eligibility",
+    "name": "pavan",
+    "income": "50000",
+    "amount": "2000000",
+    "score": "720",
+    "result": "{\"credit_rating\": \"Good\", \"eligibility_score\": 75, \"eligible\": false, \"emi\": 25879.51, \"emi_ratio\": 51.76, \"input\": {\"age\": \"32\", \"income\": \"50000\", \"credit_score\": \"720\", \"loan_amount\": \"2000000\", \"tenure_months\": \"120\", \"interest_rate\": \"9.5\", \"existing_emi\": \"0\"}, \"monthly_emi\": 25879.51, \"reasons\": [\"EMI-to-income ratio 51.8% exceeds 50% limit\"], \"recommendation\": \"Not Approved\", \"risk_level\": \"high\", \"timestamp\": \"2026-07-12T12:00:13.168146+00:00\", \"total_interest\": 1105541.38, \"total_payment\": 3105541.38}"
+  },
+  {
+    "timestamp": "2026-07-12T12:00:16.831807+00:00",
+    "type": "credit_analysis",
+    "name": "pavan",
+    "income": "",
+    "amount": "",
+    "score": 745,
+    "result": "{\"credit_score\": 745, \"rating\": {\"band\": \"very_good\", \"max\": 799, \"min\": 740, \"rating\": \"Very Good\", \"risk_level\": \"low\"}, \"risk_meter\": 74.2, \"suggestions\": [\"Pay all bills on time every month\", \"Keep credit utilization below 30%\", \"Avoid applying for multiple loans simultaneously\", \"Continue excellent payment history\", \"Negotiate better interest rates with lenders\", \"Explore premium financial products for high-score customers\"], \"timestamp\": \"2026-07-12T12:00:16.777174+00:00\"}"
+  }
+]

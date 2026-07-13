@@ -1,0 +1,34 @@
+[
+  {
+    "id": "user-001",
+    "name": "Demo User",
+    "email": "demo@finwise.ai",
+    "phone": "9876543210",
+    "password": "demo123",
+    "created_at": "2026-01-15T10:00:00Z"
+  },
+  {
+    "id": "user-002",
+    "name": "Priya Sharma",
+    "email": "priya@example.com",
+    "phone": "9123456789",
+    "password": "priya123",
+    "created_at": "2026-02-01T08:30:00Z"
+  },
+  {
+    "id": "e63d1fad-454b-414b-b97e-e0047303fa5f",
+    "name": "pavan",
+    "email": "gallapavankalyan8096@gmail.com",
+    "phone": "8096820074",
+    "password": "78ec5aa3e3adf2e76fdb1e1692642e1e$8fe31e74e5fbcb0555df2b0bed379daeb1416be7aa2437f5bde74b42dfcdc403",
+    "created_at": "2026-07-12T05:05:26.894061+00:00"
+  },
+  {
+    "id": "5a9cbd6b-6030-4a7b-a43b-7adba46ee776",
+    "name": "pavan",
+    "email": "gallapavankalyan1234@gmail.com",
+    "phone": "8096820074",
+    "password": "93daf7b9d4d70219ee4e6d146d4195a1$98a0c852dcfc3bb3b3973ac531a70dfe73069ea36ffa81681337cb296e4fcbe4",
+    "created_at": "2026-07-12T05:42:56.361460+00:00"
+  }
+]

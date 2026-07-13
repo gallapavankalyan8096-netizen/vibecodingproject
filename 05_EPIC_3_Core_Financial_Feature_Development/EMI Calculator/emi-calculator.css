@@ -1,0 +1,315 @@
+/**
+ * FinWise AI — EMI Calculator Styles
+ * Summary cards, Chart.js containers, and amortization table.
+ */
+
+/* ── Container ─────────────────────────────────────────────────────────────── */
+
+.emi-calculator {
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #1a1a2e;
+}
+
+.emi-header {
+  margin-bottom: 1.5rem;
+}
+
+.emi-title {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f3460;
+}
+
+.emi-subtitle {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+/* ── Form ──────────────────────────────────────────────────────────────────── */
+
+.emi-form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.emi-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.emi-label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.emi-field input {
+  padding: 0.625rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.emi-field input:focus {
+  outline: none;
+  border-color: #0f3460;
+  box-shadow: 0 0 0 3px rgba(15, 52, 96, 0.15);
+}
+
+.emi-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.emi-btn {
+  padding: 0.625rem 1.25rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.emi-btn:active {
+  transform: scale(0.98);
+}
+
+.emi-btn--primary {
+  background: #0f3460;
+  color: #fff;
+}
+
+.emi-btn--primary:hover {
+  background: #16213e;
+}
+
+.emi-btn--secondary {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.emi-btn--secondary:hover {
+  background: #d1d5db;
+}
+
+/* ── Result Card ───────────────────────────────────────────────────────────── */
+
+.emi-results {
+  margin-top: 1.5rem;
+}
+
+.emi-card {
+  border-radius: 12px;
+  padding: 1.25rem;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.emi-card--error {
+  border-left: 4px solid #f59e0b;
+  background: #fffbeb;
+}
+
+/* ── EMI Summary ───────────────────────────────────────────────────────────── */
+
+.emi-summary {
+  margin-bottom: 1.5rem;
+}
+
+.emi-summary__hero {
+  text-align: center;
+  padding: 1.25rem;
+  background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+  border-radius: 10px;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.emi-summary__label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.85;
+  margin-bottom: 0.25rem;
+}
+
+.emi-summary__emi {
+  display: block;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.emi-summary__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.emi-stat {
+  text-align: center;
+  padding: 0.75rem;
+  background: #f9fafb;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.emi-stat__label {
+  display: block;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6b7280;
+  margin-bottom: 0.25rem;
+}
+
+.emi-stat__value {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: #0f3460;
+}
+
+.emi-stat__value--interest {
+  color: #ef4444;
+}
+
+/* ── Charts ────────────────────────────────────────────────────────────────── */
+
+.emi-charts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.emi-chart-box {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 1rem;
+  position: relative;
+  min-height: 260px;
+}
+
+.emi-chart-title {
+  margin: 0 0 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+.emi-chart-box canvas {
+  max-height: 220px;
+}
+
+.emi-chart-fallback {
+  text-align: center;
+  font-size: 0.8125rem;
+  color: #9ca3af;
+  margin-top: 2rem;
+}
+
+/* ── Amortization Table ────────────────────────────────────────────────────── */
+
+.emi-table-section {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 1rem;
+}
+
+.emi-table-title {
+  margin: 0 0 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.emi-table-wrap {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.emi-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+
+.emi-table thead {
+  background: #0f3460;
+  color: #fff;
+}
+
+.emi-table th {
+  padding: 0.625rem 0.75rem;
+  text-align: right;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.emi-table th:first-child {
+  text-align: center;
+}
+
+.emi-table td {
+  padding: 0.5rem 0.75rem;
+  text-align: right;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.emi-table td:first-child {
+  text-align: center;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.emi-table tbody tr:hover {
+  background: #f0f9ff;
+}
+
+.emi-table__ellipsis td {
+  text-align: center !important;
+  font-style: italic;
+  color: #9ca3af;
+  background: #f9fafb;
+}
+
+/* ── Responsive ────────────────────────────────────────────────────────────── */
+
+@media (max-width: 700px) {
+  .emi-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .emi-summary__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .emi-charts {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .emi-summary__emi {
+    font-size: 1.5rem;
+  }
+}

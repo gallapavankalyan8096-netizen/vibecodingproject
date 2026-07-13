@@ -1,0 +1,155 @@
+{
+  "business_rules": {
+    "min_income": 25000,
+    "min_credit_score": 650,
+    "max_emi_ratio_percent": 50,
+    "min_age": 21,
+    "max_age": 60
+  },
+  "credit_bands": {
+    "poor": { "min": 300, "max": 579, "label": "Poor" },
+    "fair": { "min": 580, "max": 669, "label": "Fair" },
+    "good": { "min": 670, "max": 739, "label": "Good" },
+    "very_good": { "min": 740, "max": 799, "label": "Very Good" },
+    "excellent": { "min": 800, "max": 900, "label": "Excellent" }
+  },
+  "sample_applicants": [
+    {
+      "id": "app-001",
+      "name": "Rahul Verma",
+      "income": 50000,
+      "credit_score": 720,
+      "age": 32,
+      "loan_amount": 1500000,
+      "tenure_months": 120,
+      "interest_rate": 9.5,
+      "existing_emi": 0,
+      "expected": {
+        "eligible": true,
+        "emi": 19409.63,
+        "emi_ratio": 38.82,
+        "credit_rating": "Good",
+        "risk_level": "medium"
+      }
+    },
+    {
+      "id": "app-002",
+      "name": "Anita Desai",
+      "income": 50000,
+      "credit_score": 620,
+      "age": 28,
+      "loan_amount": 3500000,
+      "tenure_months": 84,
+      "interest_rate": 11.0,
+      "existing_emi": 0,
+      "expected": {
+        "eligible": false,
+        "credit_rating": "Fair",
+        "risk_level": "high",
+        "failure_reasons": ["Credit score must be at least 650", "EMI-to-income ratio exceeds 50% limit"]
+      }
+    },
+    {
+      "id": "app-003",
+      "name": "Priya Sharma",
+      "income": 75000,
+      "credit_score": 760,
+      "age": 29,
+      "loan_amount": 1500000,
+      "tenure_months": 60,
+      "interest_rate": 8.75,
+      "existing_emi": 5000,
+      "expected": {
+        "eligible": true,
+        "emi": 30955.85,
+        "emi_ratio": 47.94,
+        "credit_rating": "Very Good",
+        "risk_level": "medium"
+      }
+    },
+    {
+      "id": "app-004",
+      "name": "Suresh Kumar",
+      "income": 22000,
+      "credit_score": 680,
+      "age": 35,
+      "loan_amount": 500000,
+      "tenure_months": 36,
+      "interest_rate": 10.0,
+      "existing_emi": 0,
+      "expected": {
+        "eligible": false,
+        "credit_rating": "Good",
+        "risk_level": "high",
+        "failure_reasons": ["Minimum income required is ₹25,000"]
+      }
+    },
+    {
+      "id": "app-005",
+      "name": "Meera Nair",
+      "income": 85000,
+      "credit_score": 810,
+      "age": 45,
+      "loan_amount": 3000000,
+      "tenure_months": 180,
+      "interest_rate": 8.25,
+      "existing_emi": 8000,
+      "expected": {
+        "eligible": true,
+        "emi": 29104.21,
+        "emi_ratio": 43.65,
+        "credit_rating": "Excellent",
+        "risk_level": "medium"
+      }
+    }
+  ],
+  "sample_emi_scenarios": [
+    {
+      "id": "emi-001",
+      "principal": 1500000,
+      "annual_rate": 9.5,
+      "tenure_months": 120,
+      "expected_emi": 19409.63
+    },
+    {
+      "id": "emi-002",
+      "principal": 2000000,
+      "annual_rate": 9.5,
+      "tenure_months": 120,
+      "expected_emi": 25879.51
+    },
+    {
+      "id": "emi-003",
+      "principal": 500000,
+      "annual_rate": 12.0,
+      "tenure_months": 36,
+      "expected_emi": 16607.15
+    }
+  ],
+  "sample_credit_analyses": [
+    {
+      "id": "credit-001",
+      "credit_score": 745,
+      "rating": "Very Good",
+      "risk_meter": 74.2
+    },
+    {
+      "id": "credit-002",
+      "credit_score": 580,
+      "rating": "Fair",
+      "risk_meter": 46.7
+    },
+    {
+      "id": "credit-003",
+      "credit_score": 420,
+      "rating": "Poor",
+      "risk_meter": 20.0
+    },
+    {
+      "id": "credit-004",
+      "credit_score": 855,
+      "rating": "Excellent",
+      "risk_meter": 92.5
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "credit-001",
+    "credit_score": 745,
+    "rating": {
+      "rating": "Very Good",
+      "band": "very_good",
+      "risk_level": "low",
+      "min": 740,
+      "max": 799
+    },
+    "risk_meter": 74.2,
+    "suggestions": [
+      "Pay all bills on time every month",
+      "Keep credit utilization below 30%",
+      "Continue excellent payment history"
+    ],
+    "timestamp": "2026-03-10T16:00:00Z"
+  },
+  {
+    "id": "credit-002",
+    "credit_score": 580,
+    "rating": {
+      "rating": "Fair",
+      "band": "fair",
+      "risk_level": "high",
+      "min": 580,
+      "max": 669
+    },
+    "risk_meter": 46.7,
+    "suggestions": [
+      "Clear outstanding dues and overdue accounts",
+      "Consider a secured credit card to rebuild history"
+    ],
+    "timestamp": "2026-03-12T11:30:00Z"
+  },
+  {
+    "id": "7f95283e-06a7-4f40-ad9e-1269af25d3e4",
+    "credit_score": 745,
+    "rating": {
+      "rating": "Very Good",
+      "band": "very_good",
+      "risk_level": "low",
+      "min": 740,
+      "max": 799
+    },
+    "risk_meter": 74.2,
+    "suggestions": [
+      "Pay all bills on time every month",
+      "Keep credit utilization below 30%",
+      "Avoid applying for multiple loans simultaneously",
+      "Continue excellent payment history",
+      "Negotiate better interest rates with lenders",
+      "Explore premium financial products for high-score customers"
+    ],
+    "timestamp": "2026-07-12T05:01:35.443606+00:00"
+  },
+  {
+    "id": "5c286383-c6d2-4f2a-9e4f-a8deaa6dac3d",
+    "credit_score": 745,
+    "rating": {
+      "rating": "Very Good",
+      "band": "very_good",
+      "risk_level": "low",
+      "min": 740,
+      "max": 799
+    },
+    "risk_meter": 74.2,
+    "suggestions": [
+      "Pay all bills on time every month",
+      "Keep credit utilization below 30%",
+      "Avoid applying for multiple loans simultaneously",
+      "Continue excellent payment history",
+      "Negotiate better interest rates with lenders",
+      "Explore premium financial products for high-score customers"
+    ],
+    "timestamp": "2026-07-12T05:01:58.873114+00:00"
+  },
+  {
+    "id": "7d0e3c6b-84b2-4f04-afca-f07c5d427f9f",
+    "credit_score": 745,
+    "rating": {
+      "rating": "Very Good",
+      "band": "very_good",
+      "risk_level": "low",
+      "min": 740,
+      "max": 799
+    },
+    "risk_meter": 74.2,
+    "suggestions": [
+      "Pay all bills on time every month",
+      "Keep credit utilization below 30%",
+      "Avoid applying for multiple loans simultaneously",
+      "Continue excellent payment history",
+      "Negotiate better interest rates with lenders",
+      "Explore premium financial products for high-score customers"
+    ],
+    "timestamp": "2026-07-12T12:00:16.777174+00:00"
+  }
+]

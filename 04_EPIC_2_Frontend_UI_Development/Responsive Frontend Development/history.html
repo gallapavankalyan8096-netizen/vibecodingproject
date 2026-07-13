@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>History — FinWise AI</title>
+  <link rel="icon" href="/assets/icons/logo.svg" type="image/svg+xml">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="/css/style.css" rel="stylesheet">
+  <link href="/css/glassmorphism.css" rel="stylesheet">
+  <link href="/css-responsive/responsive.css" rel="stylesheet">
+  <link href="/css-dashboard/dashboard.css" rel="stylesheet">
+</head>
+<body>
+  <div id="app-boot-loader" class="page-loader"><div class="loader-content"><img src="/assets/icons/logo.svg" alt="" width="56" class="loader-logo"><p>Loading…</p></div></div>
+  <div data-navbar></div>
+  <main class="main-content">
+    <section class="glass-card" style="padding:1.5rem;">
+      <h2><i class="fas fa-clock-rotate-left"></i> Assessment History</h2>
+      <p class="text-muted">Recent loan, credit, and EMI records from Google Sheets / local storage.</p>
+      <div id="history-content" style="margin-top:1rem;"><p class="text-muted">Loading records…</p></div>
+    </section>
+  </main>
+  <footer class="site-footer"><p>FinWise AI &copy; 2026</p></footer>
+  <script src="/components/loader.js"></script>
+  <script src="/components/toast.js"></script>
+  <script src="/components/navbar.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js-sheets/sheets-service.js"></script>
+  <script src="/js/app.js"></script>
+  <script>
+    FinWiseApp.checkAuth().then(async function () {
+      var el = document.getElementById('history-content');
+      try {
+        var data = await FinWiseAPI.readSheets();
+        var loans = (data.loan_records || []).slice().reverse();
+        var credits = (data.credit_reports || []).slice().reverse();
+        if (!loans.length && !credits.length) {
+          el.innerHTML = '<p class="text-muted">No records yet. Run an assessment from the dashboard.</p>';
+          return;
+        }
+        var html = '<table class="data-table"><thead><tr><th>Type</th><th>Date</th><th>Score</th><th>Result</th></tr></thead><tbody>';
+        loans.forEach(function (r) {
+          html += '<tr><td>Loan</td><td>' + FinWiseApp.formatDate(r.timestamp) + '</td><td>' + (r.eligibility_score || '—') + '</td><td>' + (r.recommendation || '—') + '</td></tr>';
+        });
+        credits.forEach(function (r) {
+          html += '<tr><td>Credit</td><td>' + FinWiseApp.formatDate(r.timestamp) + '</td><td>' + (r.credit_score || '—') + '</td><td>' + ((r.rating && r.rating.rating) || '—') + '</td></tr>';
+        });
+        html += '</tbody></table>';
+        el.innerHTML = html;
+      } catch (e) {
+        el.innerHTML = '<p class="text-muted">Unable to load history. ' + e.message + '</p>';
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+[
+  {
+    "id": "loan-001",
+    "eligible": true,
+    "eligibility_score": 100,
+    "risk_level": "low",
+    "emi": 21247.04,
+    "emi_ratio": 42.49,
+    "monthly_emi": 21247.04,
+    "credit_rating": "Good",
+    "recommendation": "Approved",
+    "input": {
+      "income": 50000,
+      "credit_score": 720,
+      "age": 32,
+      "loan_amount": 2000000,
+      "tenure_months": 120,
+      "interest_rate": 9.5
+    },
+    "timestamp": "2026-03-10T14:22:00Z"
+  },
+  {
+    "id": "loan-002",
+    "eligible": false,
+    "eligibility_score": 50,
+    "risk_level": "high",
+    "emi": 45000.0,
+    "emi_ratio": 90.0,
+    "monthly_emi": 45000.0,
+    "credit_rating": "Fair",
+    "recommendation": "Not Approved",
+    "reasons": [
+      "EMI-to-income ratio 90.0% exceeds 50% limit"
+    ],
+    "input": {
+      "income": 50000,
+      "credit_score": 620,
+      "age": 28,
+      "loan_amount": 3500000,
+      "tenure_months": 84,
+      "interest_rate": 11.0
+    },
+    "timestamp": "2026-03-11T09:15:00Z"
+  },
+  {
+    "id": "c18e7e83-d1a1-4ce2-b941-da7763c8895e",
+    "eligible": true,
+    "eligibility_score": 100,
+    "risk_level": "medium",
+    "emi": 19409.63,
+    "emi_ratio": 38.82,
+    "monthly_emi": 19409.63,
+    "total_interest": 829156.04,
+    "total_payment": 2329156.04,
+    "credit_rating": "Good",
+    "reasons": [
+      "All eligibility criteria met"
+    ],
+    "recommendation": "Approved",
+    "timestamp": "2026-07-12T05:01:35.407116+00:00",
+    "input": {
+      "age": 32,
+      "credit_score": 720,
+      "existing_emi": 0,
+      "income": 50000,
+      "interest_rate": 9.5,
+      "loan_amount": 1500000,
+      "tenure_months": 120
+    }
+  },
+  {
+    "id": "db93caf5-fd19-490a-ab20-cee94af522ab",
+    "eligible": false,
+    "eligibility_score": 50,
+    "risk_level": "high",
+    "emi": 10623.52,
+    "emi_ratio": 53.12,
+    "monthly_emi": 10623.52,
+    "total_interest": 137411.34,
+    "total_payment": 637411.34,
+    "credit_rating": "Good",
+    "reasons": [
+      "Minimum income required is ₹25,000",
+      "EMI-to-income ratio 53.1% exceeds 50% limit"
+    ],
+    "recommendation": "Not Approved",
+    "timestamp": "2026-07-12T05:01:35.418584+00:00",
+    "input": {
+      "age": 32,
+      "credit_score": 720,
+      "income": 20000,
+      "interest_rate": 10,
+      "loan_amount": 500000,
+      "tenure_months": 60
+    }
+  },
+  {
+    "id": "c7aef233-6b28-4a9d-ba42-74f46b052cfc",
+    "eligible": true,
+    "eligibility_score": 100,
+    "risk_level": "medium",
+    "emi": 19409.63,
+    "emi_ratio": 38.82,
+    "monthly_emi": 19409.63,
+    "total_interest": 829156.04,
+    "total_payment": 2329156.04,
+    "credit_rating": "Good",
+    "reasons": [
+      "All eligibility criteria met"
+    ],
+    "recommendation": "Approved",
+    "timestamp": "2026-07-12T05:01:58.841031+00:00",
+    "input": {
+      "age": 32,
+      "credit_score": 720,
+      "existing_emi": 0,
+      "income": 50000,
+      "interest_rate": 9.5,
+      "loan_amount": 1500000,
+      "tenure_months": 120
+    }
+  },
+  {
+    "id": "2ae5457f-1f33-4367-ba02-4d966d39389e",
+    "eligible": false,
+    "eligibility_score": 50,
+    "risk_level": "high",
+    "emi": 10623.52,
+    "emi_ratio": 53.12,
+    "monthly_emi": 10623.52,
+    "total_interest": 137411.34,
+    "total_payment": 637411.34,
+    "credit_rating": "Good",
+    "reasons": [
+      "Minimum income required is ₹25,000",
+      "EMI-to-income ratio 53.1% exceeds 50% limit"
+    ],
+    "recommendation": "Not Approved",
+    "timestamp": "2026-07-12T05:01:58.846083+00:00",
+    "input": {
+      "age": 32,
+      "credit_score": 720,
+      "income": 20000,
+      "interest_rate": 10,
+      "loan_amount": 500000,
+      "tenure_months": 60
+    }
+  },
+  {
+    "id": "9807b422-881e-421f-abc6-79deec4c32d9",
+    "eligible": false,
+    "eligibility_score": 75,
+    "risk_level": "high",
+    "emi": 25879.51,
+    "emi_ratio": 51.76,
+    "monthly_emi": 25879.51,
+    "total_interest": 1105541.38,
+    "total_payment": 3105541.38,
+    "credit_rating": "Good",
+    "reasons": [
+      "EMI-to-income ratio 51.8% exceeds 50% limit"
+    ],
+    "recommendation": "Not Approved",
+    "timestamp": "2026-07-12T05:05:42.528940+00:00",
+    "input": {
+      "age": "32",
+      "income": "50000",
+      "credit_score": "720",
+      "loan_amount": "2000000",
+      "tenure_months": "120",
+      "interest_rate": "9.5",
+      "existing_emi": "1"
+    }
+  },
+  {
+    "id": "a2079d5c-9fb6-48c1-9b88-8b9871234665",
+    "eligible": false,
+    "eligibility_score": 75,
+    "risk_level": "high",
+    "emi": 25879.51,
+    "emi_ratio": 51.76,
+    "monthly_emi": 25879.51,
+    "total_interest": 1105541.38,
+    "total_payment": 3105541.38,
+    "credit_rating": "Good",
+    "reasons": [
+      "EMI-to-income ratio 51.8% exceeds 50% limit"
+    ],
+    "recommendation": "Not Approved",
+    "timestamp": "2026-07-12T05:05:44.503267+00:00",
+    "input": {
+      "age": "32",
+      "income": "50000",
+      "credit_score": "720",
+      "loan_amount": "2000000",
+      "tenure_months": "120",
+      "interest_rate": "9.5",
+      "existing_emi": "1"
+    }
+  },
+  {
+    "id": "81a2e6aa-9d93-40fc-ad1f-f158b11160d1",
+    "eligible": false,
+    "eligibility_score": 75,
+    "risk_level": "high",
+    "emi": 25879.51,
+    "emi_ratio": 51.76,
+    "monthly_emi": 25879.51,
+    "total_interest": 1105541.38,
+    "total_payment": 3105541.38,
+    "credit_rating": "Good",
+    "reasons": [
+      "EMI-to-income ratio 51.8% exceeds 50% limit"
+    ],
+    "recommendation": "Not Approved",
+    "timestamp": "2026-07-12T05:43:10.651474+00:00",
+    "input": {
+      "age": "32",
+      "income": "50000",
+      "credit_score": "720",
+      "loan_amount": "2000000",
+      "tenure_months": "120",
+      "interest_rate": "9.5",
+      "existing_emi": "0"
+    }
+  },
+  {
+    "id": "803b356f-174f-485e-84af-e35f7295125b",
+    "eligible": false,
+    "eligibility_score": 75,
+    "risk_level": "high",
+    "emi": 25879.51,
+    "emi_ratio": 51.76,
+    "monthly_emi": 25879.51,
+    "total_interest": 1105541.38,
+    "total_payment": 3105541.38,
+    "credit_rating": "Good",
+    "reasons": [
+      "EMI-to-income ratio 51.8% exceeds 50% limit"
+    ],
+    "recommendation": "Not Approved",
+    "timestamp": "2026-07-12T12:00:13.168146+00:00",
+    "input": {
+      "age": "32",
+      "income": "50000",
+      "credit_score": "720",
+      "loan_amount": "2000000",
+      "tenure_months": "120",
+      "interest_rate": "9.5",
+      "existing_emi": "0"
+    }
+  }
+]

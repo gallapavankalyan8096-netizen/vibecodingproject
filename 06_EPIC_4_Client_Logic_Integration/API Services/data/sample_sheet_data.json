@@ -1,0 +1,10 @@
+{
+  "sheet_name": "FinWise AI Records",
+  "columns": ["Timestamp", "Type", "Name", "Income", "Amount", "Score", "Result"],
+  "sample_rows": [
+    ["2026-03-10T14:22:00Z", "loan", "Demo User", 50000, 2000000, 100, "Approved"],
+    ["2026-03-10T16:00:00Z", "credit", "Priya Sharma", 45000, 0, 745, "Very Good"],
+    ["2026-03-11T10:30:00Z", "emi", "Demo User", 0, 1500000, 0, "EMI: 19342.05"],
+    ["2026-03-12T09:00:00Z", "ai", "Demo User", 50000, 0, 720, "5 tips generated"]
+  ]
+}
